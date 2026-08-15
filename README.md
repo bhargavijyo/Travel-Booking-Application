@@ -85,7 +85,7 @@ https://github.com/your-username/travelgo
 Add your Netlify deployment URL here:
 
 ```text
-https://your-project-name.netlify.app
+https://earnest-kringle-7478b6.netlify.app/
 ```
 
 ## Important
